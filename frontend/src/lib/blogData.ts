@@ -587,8 +587,8 @@ Happy holidays and merry Christmas!
     title: '10 Best Romantic Couple AI Photo Editing Prompts for Gemini and ChatGPT (2026)',
     slug: 'best-romantic-couple-ai-photo-editing-prompts',
     excerpt: "Want to turn an ordinary couple photograph into a beautiful romantic photoshoot? Explore 10 romantic couple AI photo editing prompts for Google Gemini and ChatGPT.",
-    coverImage: '/blog/couple/couple-prompt-01.webp',
-    coverImageAlt: 'Romantic Indian couple wearing a traditional red silk saree and embroidered ivory kurta in a decorated Indian courtyard.',
+    coverImage: '/blog/couple/romantic-couple-ai-prompts-hero.webp',
+    coverImageAlt: 'Romantic Indian couple in traditional outfits featured in a guide to AI couple photoshoot prompts.',
     category: 'AI Photo Editing',
     categorySlug: 'ai-photo-editing',
     tags: ['Romantic Couple', 'Couple Prompts', 'AI Photo Editing', 'Google Gemini', 'ChatGPT', 'Pre-Wedding'],
@@ -817,6 +817,8 @@ A beautiful outdoor romantic portrait featuring elegant outfits, blooming flower
 
 Give your couple photograph a timeless vintage appearance inspired by classic romantic film photography.
 
+![Vintage romantic Indian couple sitting on old stone steps, wearing a cream kurta and floral saree beneath pink bougainvillea.](/blog/couple/couple-prompt-09.webp "Vintage-inspired romantic portrait in traditional Indian attire.")
+
 [PROMPT:9]
 
 ---
@@ -824,6 +826,8 @@ Give your couple photograph a timeless vintage appearance inspired by classic ro
 ## 10. Fairytale Romantic Garden Photoshoot {#prompt-10}
 
 Create a magical romantic portrait featuring dreamy lighting, beautiful outfits and a fairytale-inspired garden.
+
+![Romantic Indian couple in an ivory kurta and pink embroidered outfit sharing a playful embrace in a flower-filled garden.](/blog/couple/couple-prompt-10.webp "Playful romantic moment in a blooming garden.")
 
 [PROMPT:10]
 
