@@ -1032,6 +1032,8 @@ A black saree creates a sophisticated and glamorous appearance. This concept foc
 
 Celebrate traditional Bengali fashion with a beautiful red-and-white saree portrait inspired by classic festive photography.
 
+![Indian woman wearing a traditional white and red Bengali saree with gold jewellery and jasmine flowers, holding a festive brass plate.](/blog/saree/saree-prompt-03.webp "Traditional Bengali beauty in a red and white saree.")
+
 [PROMPT:3]
 
 ---
@@ -1039,6 +1041,8 @@ Celebrate traditional Bengali fashion with a beautiful red-and-white saree portr
 ## 4. Pink Saree Flower Garden Portrait {#prompt-4}
 
 This concept combines soft pastel fashion with a beautiful outdoor garden, creating a dreamy and romantic aesthetic.
+
+![Indian woman wearing a pastel-pink floral organza saree in a beautiful flower garden.](/blog/saree/saree-prompt-04.webp "Dreamy pastel-pink saree portrait surrounded by blooming flowers.")
 
 [PROMPT:4]
 
