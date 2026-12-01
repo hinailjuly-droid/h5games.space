@@ -1092,6 +1092,8 @@ Combine traditional Indian clothing with modern luxury fashion photography for a
 
 Warm sunset lighting creates a beautiful natural glow, making this concept ideal for aesthetic traditional Indian portraits.
 
+![Indian woman wearing a mustard-yellow silk saree with golden embroidery in a sunlit garden.](/blog/saree/saree-prompt-09.webp "Golden-hour traditional saree portrait.")
+
 [PROMPT:9]
 
 ---
@@ -1099,6 +1101,8 @@ Warm sunset lighting creates a beautiful natural glow, making this concept ideal
 ## 10. Luxury Indian Bridal Saree Portrait {#prompt-10}
 
 Finish the collection with a luxurious bridal-inspired saree photoshoot featuring traditional jewellery and elegant wedding decorations.
+
+![Indian bride wearing a luxurious deep-maroon Banarasi silk saree with elaborate gold jewellery and traditional bridal decorations.](/blog/saree/saree-prompt-10.webp "Traditional bridal elegance in a luxurious maroon Banarasi saree.")
 
 [PROMPT:10]
 
