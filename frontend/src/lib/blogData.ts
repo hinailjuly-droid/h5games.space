@@ -1052,6 +1052,8 @@ This concept combines soft pastel fashion with a beautiful outdoor garden, creat
 
 A rainy-day portrait adds a dramatic cinematic atmosphere to traditional Indian fashion. This concept features reflections, raindrops and a beautiful saree.
 
+![Indian woman wearing a royal-blue saree with silver embroidery, standing under a transparent umbrella in a rainy stone corridor.](/blog/saree/saree-prompt-05.webp "Cinematic rainy-day portrait in a royal-blue saree.")
+
 [PROMPT:5]
 
 ---
