@@ -1062,6 +1062,8 @@ A rainy-day portrait adds a dramatic cinematic atmosphere to traditional Indian 
 
 Create a luxurious royal-inspired portrait featuring a traditional silk saree and magnificent Indian palace architecture.
 
+![Indian woman wearing a royal-blue Kanchipuram silk saree with elaborate gold jewellery, seated on ornate palace steps.](/blog/saree/saree-prompt-06.webp "Royal elegance in a blue silk saree.")
+
 [PROMPT:6]
 
 ---
