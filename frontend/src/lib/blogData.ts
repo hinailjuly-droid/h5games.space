@@ -856,4 +856,264 @@ Romantic couple photography doesn't always require a professional photoshoot. Wi
 Try different styles, preserve your favourite memories and create beautiful couple portraits worth sharing.
     `,
   },
+  {
+    _id: 'article-indian-saree',
+    title: '10 Best Indian Girl Saree AI Photo Editing Prompts for Gemini & ChatGPT (2026)',
+    slug: 'best-indian-girl-saree-ai-photo-editing-prompts',
+    excerpt: "Want to transform your ordinary photograph into a beautiful traditional Indian saree photoshoot? Explore 10 Indian girl saree AI photo editing prompts for Google Gemini and ChatGPT.",
+    coverImage: '/blog/saree/saree-prompt-01.webp',
+    coverImageAlt: 'Indian woman wearing a luxurious red Banarasi silk saree with traditional gold jewellery, seated in a heritage-inspired interior.',
+    category: 'AI Photo Editing',
+    categorySlug: 'ai-photo-editing',
+    tags: ['Indian Saree', 'Saree Prompts', 'AI Photo Editing', 'Google Gemini', 'ChatGPT', 'Traditional Fashion'],
+    author: {
+      name: 'Elena Rostova',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
+      role: 'Prompt Engineer & Photographer',
+    },
+    readTime: '8 min read',
+    publishedAt: '2026-12-01',
+    updatedAt: '2026-12-01',
+    featured: true,
+    popular: true,
+    relatedPromptCategory: 'fashion',
+    toc: [
+      { id: 'how-to-create', title: 'How to Create Indian Saree Photos Using Gemini' },
+      { id: 'prompt-1', title: '1. Royal Red Silk Saree Portrait' },
+      { id: 'prompt-2', title: '2. Glamorous Black Saree Night Portrait' },
+      { id: 'prompt-3', title: '3. Traditional Bengali Red and White Saree Look' },
+      { id: 'prompt-4', title: '4. Pink Saree Flower Garden Portrait' },
+      { id: 'prompt-5', title: '5. Cinematic Rainy Day Saree Photography' },
+      { id: 'prompt-6', title: '6. Royal Blue Silk Saree Palace Portrait' },
+      { id: 'prompt-7', title: '7. Elegant White Saree Aesthetic Portrait' },
+      { id: 'prompt-8', title: '8. Modern Designer Saree Fashion Shoot' },
+      { id: 'prompt-9', title: '9. Golden Hour Traditional Saree Portrait' },
+      { id: 'prompt-10', title: '10. Luxury Indian Bridal Saree Portrait' },
+      { id: 'tips', title: 'Tips for Getting Better AI Saree Photos' },
+      { id: 'final-thoughts', title: 'Final Thoughts' },
+      { id: 'faqs', title: 'Frequently Asked Questions' },
+    ],
+    prompts: [
+      {
+        title: 'Royal Red Silk Saree Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Red silk sarees are a timeless part of Indian traditional fashion. This prompt creates a beautiful portrait inspired by traditional Indian photography, with elegant jewellery and a luxurious setting.',
+        prompt: "Transform the uploaded photograph into a stunning traditional Indian portrait. Preserve the woman's original facial identity, facial structure, skin tone and recognizable features. Dress her in a luxurious deep-red Banarasi silk saree featuring intricate golden zari embroidery and a beautifully draped pallu. Add traditional gold jhumka earrings, a delicate necklace, bangles and a small red bindi. Position her sitting gracefully on an ornate wooden chair, looking directly into the camera with a natural confident expression. Set the scene inside a traditional Indian haveli with carved wooden doors, warm lantern lighting and subtle floral decorations. Use rich colours, realistic silk textures, professional portrait photography and elegant cinematic lighting. Vertical 4:5 composition.",
+      },
+      {
+        title: 'Glamorous Black Saree Night Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'A black saree creates a sophisticated and glamorous appearance. This concept focuses on modern Indian fashion photography with dramatic evening lighting.',
+        prompt: "Transform the uploaded photograph into a glamorous black saree fashion portrait. Preserve the woman's original facial identity and recognizable features. Dress her in a stylish black georgette saree with subtle silver detailing and a sleeveless designer blouse. Add elegant silver earrings, a delicate bracelet and sophisticated makeup while keeping her natural appearance. Position her standing beside a beautifully illuminated balcony railing, with one hand gently resting on it and her face looking directly towards the camera. Create a luxurious nighttime city background with blurred golden lights and a dramatic urban atmosphere. Use professional fashion photography, realistic fabric textures, soft cinematic lighting and high-end editorial composition.",
+      },
+      {
+        title: 'Traditional Bengali Red and White Saree Look',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Celebrate traditional Bengali fashion with a beautiful red-and-white saree portrait inspired by classic festive photography.',
+        prompt: "Transform the uploaded photograph into an authentic traditional Bengali festive portrait. Preserve the woman's original facial identity and recognizable facial features. Dress her in a classic white saree with a rich red border, traditionally draped in Bengali style. Add traditional gold jewellery, red and white bangles, a red bindi and a beautifully styled bun decorated with fresh white flowers. Position her standing beside a traditional Bengali window, holding a small brass plate with flowers. Her head should be slightly tilted towards the camera with a gentle natural smile. Include subtle festive decorations, warm indoor lighting and traditional architectural details. Use authentic Indian cultural styling, realistic photography and rich natural colours.",
+      },
+      {
+        title: 'Pink Saree Flower Garden Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'This concept combines soft pastel fashion with a beautiful outdoor garden, creating a dreamy and romantic aesthetic.',
+        prompt: "Transform the uploaded photograph into a dreamy outdoor Indian fashion portrait. Preserve the woman's original facial identity and recognizable features. Dress her in a beautiful pastel-pink organza saree with delicate floral embroidery and a matching designer blouse. Add elegant pearl earrings, a delicate necklace and soft natural makeup. Position her standing among blooming pink flowers in a beautiful garden, gently holding the edge of her saree while looking directly at the camera. Capture a full-body composition with flowers in the foreground and lush greenery in the background. Use soft afternoon sunlight, natural colours, realistic fabric movement and professional editorial fashion photography.",
+      },
+      {
+        title: 'Cinematic Rainy Day Saree Photography',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'A rainy-day portrait adds a dramatic cinematic atmosphere to traditional Indian fashion. This concept features reflections, raindrops and a beautiful saree.',
+        prompt: "Transform the uploaded photograph into a cinematic rainy-day Indian saree portrait. Preserve the woman's original facial identity and recognizable features. Dress her in a deep royal-blue chiffon saree with delicate silver borders and an elegant matching blouse. Position her standing beneath a traditional stone veranda during gentle rainfall, holding a transparent umbrella in one hand. Capture her looking over her shoulder directly towards the camera while raindrops fall in the background. Include wet stone flooring, blurred greenery and soft reflections. Use moody cinematic lighting, realistic raindrops, detailed saree textures and professional atmospheric portrait photography.",
+      },
+      {
+        title: 'Royal Blue Silk Saree Palace Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Create a luxurious royal-inspired portrait featuring a traditional silk saree and magnificent Indian palace architecture.',
+        prompt: "Transform the uploaded photograph into a luxurious royal Indian palace portrait. Preserve the woman's original facial identity, facial structure and recognizable features. Dress her in a royal-blue Kanchipuram silk saree with intricate golden borders and traditional gold jewellery. Style her hair in an elegant braided hairstyle decorated with jasmine flowers. Position her seated gracefully on wide marble palace steps, with one hand resting naturally beside her and the other holding a delicate flower. Capture her looking straight at the camera. Include ornate palace arches, carved pillars, decorative lamps and rich architectural details. Use sophisticated royal photography, natural skin textures, cinematic lighting and realistic silk fabric.",
+      },
+      {
+        title: 'Elegant White Saree Aesthetic Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'A white saree offers a graceful, minimal and timeless photography style. This concept focuses on soft lighting and a peaceful environment.',
+        prompt: "Transform the uploaded photograph into an elegant minimal Indian saree portrait. Preserve the woman's original facial identity and recognizable features. Dress her in a beautiful ivory-white cotton silk saree with delicate pearl detailing and a simple matching blouse. Add small pearl earrings, a thin bracelet and minimal natural makeup. Position her beside a large traditional window with soft sunlight falling across her face. Capture her standing naturally while gently adjusting her saree pallu, looking towards the camera with a peaceful expression. Use a clean neutral background, soft natural lighting, realistic skin textures and refined editorial portrait photography.",
+      },
+      {
+        title: 'Modern Designer Saree Fashion Shoot',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Combine traditional Indian clothing with modern luxury fashion photography for a stylish contemporary portrait.',
+        prompt: "Transform the uploaded photograph into a high-end modern Indian fashion magazine photoshoot. Preserve the woman's original facial identity and recognizable features. Dress her in a fashionable champagne-gold designer saree with contemporary pleating, delicate shimmer and a stylish sleeveless blouse. Add statement earrings, a modern bracelet and elegant makeup. Position her walking confidently down a luxurious staircase, captured in a full-body three-quarter camera angle. Her saree should flow naturally with her movement. Include a modern architectural interior with marble surfaces, elegant lighting and sophisticated neutral tones. Use premium fashion campaign photography, realistic fabric details and sharp professional image quality.",
+      },
+      {
+        title: 'Golden Hour Traditional Saree Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Warm sunset lighting creates a beautiful natural glow, making this concept ideal for aesthetic traditional Indian portraits.',
+        prompt: "Transform the uploaded photograph into a beautiful golden-hour Indian saree portrait. Preserve the woman's original facial identity and recognizable features. Dress her in a mustard-yellow silk saree with subtle golden embroidery and traditional jewellery. Position her standing in an open garden near a traditional stone wall, with one hand gently holding her saree pallu. Capture her face turned directly towards the camera with a warm natural smile. Use beautiful golden sunlight coming from behind, creating a soft glowing outline around her hair and saree. Include subtle greenery, natural shadows and a dreamy outdoor atmosphere. Use professional portrait photography, realistic skin textures and warm cinematic colours.",
+      },
+      {
+        title: 'Luxury Indian Bridal Saree Portrait',
+        model: 'Google Gemini & ChatGPT',
+        aspectRatio: '4:5',
+        explanation: 'Finish the collection with a luxurious bridal-inspired saree photoshoot featuring traditional jewellery and elegant wedding decorations.',
+        prompt: "Transform the uploaded photograph into a luxurious Indian bridal portrait. Preserve the woman's original facial identity, facial structure, skin tone and recognizable features. Dress her in an exquisite deep-maroon bridal Banarasi saree with elaborate golden embroidery and a beautifully arranged pallu. Add traditional bridal jewellery including a statement necklace, maang tikka, jhumka earrings, bangles and a delicate nose ring. Style her hair in a sophisticated bridal bun decorated with fresh flowers. Position her seated gracefully on an ornate wedding sofa, looking directly at the camera with a confident gentle expression. Include a beautifully decorated wedding backdrop with flowers, warm golden lights and traditional Indian decorations. Use luxury bridal photography, detailed fabric textures and professional cinematic lighting.",
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I create Indian saree photos using Google Gemini?',
+        answer: 'Yes. Upload your photograph to Gemini and provide a detailed saree photo editing prompt describing the outfit, pose, background and photography style.',
+      },
+      {
+        question: 'Which AI is best for saree photo editing?',
+        answer: 'Google Gemini and ChatGPT both offer image generation and editing capabilities. The results depend on the reference photograph, prompt details and available image-generation features.',
+      },
+      {
+        question: 'Can I use these saree prompts with ChatGPT?',
+        answer: "Yes. You can copy these prompts and use them with ChatGPT's image generation and editing features.",
+      },
+      {
+        question: 'Can AI change my outfit into a saree while keeping my face?',
+        answer: 'AI can attempt to preserve your original facial identity while changing your clothing and background. Results may vary, so use a clear reference photograph.',
+      },
+      {
+        question: 'Are these Indian saree AI prompts free?',
+        answer: 'Yes. The prompts in this article are free to copy. However, image-generation limits and subscription requirements depend on the platform you use.',
+      },
+    ],
+    content: `
+Want to transform your ordinary photograph into a beautiful traditional Indian saree photoshoot? With AI image generators like **Google Gemini** and **ChatGPT**, you can create stunning saree portraits in different colours, styles and locations without visiting a professional photography studio.
+
+Whether you love the elegance of a red silk saree, the beauty of a traditional Bengali look, a glamorous black saree photoshoot or a dreamy outdoor portrait, the right AI prompt can help bring your ideas to life.
+
+In this article, we've collected **10 Indian girl saree AI photo editing prompts** that you can copy and try using **Google Gemini** and **ChatGPT**. Each prompt features a different outfit, pose, background and photography style.
+
+---
+
+## How to Create Indian Saree Photos Using Gemini {#how-to-create}
+
+1. Open Google Gemini or ChatGPT.
+2. Upload a clear photograph of yourself.
+3. Choose any AI prompt from this article.
+4. Copy and paste the prompt into the image generator.
+5. Generate your image and request adjustments if necessary.
+
+**Tip:** Use a clear reference photograph and ask the AI to preserve your original facial identity and recognizable features.
+
+---
+
+## 1. Royal Red Silk Saree Portrait {#prompt-1}
+
+Red silk sarees are a timeless part of Indian traditional fashion. This prompt creates a beautiful portrait inspired by traditional Indian photography, with elegant jewellery and a luxurious setting.
+
+![Indian woman wearing a luxurious red Banarasi silk saree with traditional gold jewellery, seated in a heritage-inspired interior.](/blog/saree/saree-prompt-01.webp "Elegant traditional portrait in a royal red silk saree.")
+
+[PROMPT:1]
+
+---
+
+## 2. Glamorous Black Saree Night Portrait {#prompt-2}
+
+A black saree creates a sophisticated and glamorous appearance. This concept focuses on modern Indian fashion photography with dramatic evening lighting.
+
+[PROMPT:2]
+
+---
+
+## 3. Traditional Bengali Red and White Saree Look {#prompt-3}
+
+Celebrate traditional Bengali fashion with a beautiful red-and-white saree portrait inspired by classic festive photography.
+
+[PROMPT:3]
+
+---
+
+## 4. Pink Saree Flower Garden Portrait {#prompt-4}
+
+This concept combines soft pastel fashion with a beautiful outdoor garden, creating a dreamy and romantic aesthetic.
+
+[PROMPT:4]
+
+---
+
+## 5. Cinematic Rainy Day Saree Photography {#prompt-5}
+
+A rainy-day portrait adds a dramatic cinematic atmosphere to traditional Indian fashion. This concept features reflections, raindrops and a beautiful saree.
+
+[PROMPT:5]
+
+---
+
+## 6. Royal Blue Silk Saree Palace Portrait {#prompt-6}
+
+Create a luxurious royal-inspired portrait featuring a traditional silk saree and magnificent Indian palace architecture.
+
+[PROMPT:6]
+
+---
+
+## 7. Elegant White Saree Aesthetic Portrait {#prompt-7}
+
+A white saree offers a graceful, minimal and timeless photography style. This concept focuses on soft lighting and a peaceful environment.
+
+[PROMPT:7]
+
+---
+
+## 8. Modern Designer Saree Fashion Shoot {#prompt-8}
+
+Combine traditional Indian clothing with modern luxury fashion photography for a stylish contemporary portrait.
+
+[PROMPT:8]
+
+---
+
+## 9. Golden Hour Traditional Saree Portrait {#prompt-9}
+
+Warm sunset lighting creates a beautiful natural glow, making this concept ideal for aesthetic traditional Indian portraits.
+
+[PROMPT:9]
+
+---
+
+## 10. Luxury Indian Bridal Saree Portrait {#prompt-10}
+
+Finish the collection with a luxurious bridal-inspired saree photoshoot featuring traditional jewellery and elegant wedding decorations.
+
+[PROMPT:10]
+
+---
+
+## Tips for Getting Better AI Saree Photos {#tips}
+
+### 1. Upload a clear reference photograph
+A well-lit photograph with a visible face can help the AI preserve your appearance.
+
+### 2. Describe the saree properly
+Mention the colour, material, border, blouse design and draping style to get more accurate results.
+
+### 3. Experiment with different poses
+Try sitting, standing, walking, looking directly at the camera and natural candid poses.
+
+### 4. Choose the right aspect ratio
+A vertical 4:5 or 2:3 composition works well for portrait-style photos and social media posts.
+
+### 5. Keep your facial identity consistent
+Include instructions such as "preserve my original facial identity and recognizable features" when editing your reference photograph.
+
+---
+
+## Final Thoughts {#final-thoughts}
+
+Indian sarees represent elegance, tradition and timeless fashion. With the right AI photo editing prompts, you can experiment with different saree colours, traditional jewellery, modern fashion styles and beautiful photography backgrounds.
+
+Try these 10 Indian girl saree AI prompts with Gemini or ChatGPT and create portraits that match your personal style.
+    `,
+  },
 ];

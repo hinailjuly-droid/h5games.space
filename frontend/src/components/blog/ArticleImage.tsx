@@ -23,6 +23,7 @@ export default function ArticleImage({
     src.includes('gta-6') ||
     src.includes('christmas') ||
     src.includes('couple') ||
+    src.includes('saree') ||
     src.includes('portrait');
 
   return (
