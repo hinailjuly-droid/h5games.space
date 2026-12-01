@@ -1022,6 +1022,8 @@ Red silk sarees are a timeless part of Indian traditional fashion. This prompt c
 
 A black saree creates a sophisticated and glamorous appearance. This concept focuses on modern Indian fashion photography with dramatic evening lighting.
 
+![Indian woman wearing a glamorous black saree with silver embroidery on a beautifully illuminated balcony at night.](/blog/saree/saree-prompt-02.webp "Elegant black saree portrait with a glamorous city-night backdrop.")
+
 [PROMPT:2]
 
 ---
