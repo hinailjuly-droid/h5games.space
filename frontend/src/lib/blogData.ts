@@ -1072,6 +1072,8 @@ Create a luxurious royal-inspired portrait featuring a traditional silk saree an
 
 A white saree offers a graceful, minimal and timeless photography style. This concept focuses on soft lighting and a peaceful environment.
 
+![Indian woman wearing an elegant ivory-white embroidered saree with pearl jewellery beside a traditional wooden window.](/blog/saree/saree-prompt-07.webp "Graceful ivory saree portrait in soft natural light.")
+
 [PROMPT:7]
 
 ---
@@ -1079,6 +1081,8 @@ A white saree offers a graceful, minimal and timeless photography style. This co
 ## 8. Modern Designer Saree Fashion Shoot {#prompt-8}
 
 Combine traditional Indian clothing with modern luxury fashion photography for a stylish contemporary portrait.
+
+![Indian woman wearing a glamorous champagne-gold designer saree on a luxurious modern marble staircase.](/blog/saree/saree-prompt-08.webp "Modern designer saree fashion in a luxurious setting.")
 
 [PROMPT:8]
 
